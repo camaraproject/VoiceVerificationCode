@@ -1,4 +1,4 @@
 | Org                    | Name                                      | GitHub Username        |
 | -----------------------| ------------------------------------------| -----------------------|
-| ChinaUincom | Niu Jincui | niu-chinauicom |
-| ChinaUincom | Xiao Dongrui | ChinaUnicomXiaoDongrui |
+| ChinaUnicom | Niu Jincui | niu-chinauicom |
+| ChinaUnicom | Xiao Dongrui | ChinaUnicomXiaoDongrui |
